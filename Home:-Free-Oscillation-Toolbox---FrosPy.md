@@ -25,9 +25,11 @@ The splittingfunctions of our [toroidal mode overtone paper](https://doi.org/10.
 * Splittingfunc / Set
 * Setup
 
-
+# Spectrum App
+Spectrum is an example tool that uses frospy's core classes to plot normal mode frequency spectra.
 
 ## Usage
+To use the app in a python script use the following lines:
 ```
 from frospy.spectrum.app import spectrum
 data = 'PATH-TO-DATA-FILE'
@@ -35,11 +37,8 @@ syn = 'PATH-TO-SYNTHETICS-FILE'
 spectrum(data, syn)
 ```
 
-# Spectrum App
-Spectrum is an example tool that uses frospy's core classes to plot normal mode frequency spectra.
-
 ## Run
-To run spectrum enter the following line
+To run spectrum from the command line enter the following line
 ```
 (nmpy) $ ipython run_spectrum.py
 ```
