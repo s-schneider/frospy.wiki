@@ -35,7 +35,7 @@ syn = 'PATH-TO-SYNTHETICS-FILE'
 spectrum(data, syn)
 ```
 
-## Spectrum
+# Spectrum App
 Spectrum is an example tool that uses frospy's core classes to plot normal mode frequency spectra.
 
 ## Run
