@@ -1,3 +1,3 @@
 Welcome to the frospy wiki!
 
-* [Classes](classes)
+* [Classes](core-classes)
