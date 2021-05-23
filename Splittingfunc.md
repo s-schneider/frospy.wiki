@@ -13,9 +13,9 @@ SF.plot_map()
 To plot a branch of modes
 ```
 from frospy.splitting.load import load
-from frospy.plot.branch import coeffs_per_mode
+from frospy.plot.branch import branch
 
-SF = load(format='RR', modes=['0T4', '0T5', '0T6', '0T7', '0T8'], return_set=True)
+SF = load(format='SAS', modes=['0T4', '0T5', '0T6', '0T7', '0T8'], return_set=True)
 
-coeffs_per_mode(SF_in=SF, degree=0, plot_f_center=True, mode='t', n=0)
+branch(SF_in=SF, degree=0, plot_f_center=True, mode='t', n=0)
 ```
