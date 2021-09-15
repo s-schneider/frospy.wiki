@@ -33,8 +33,8 @@ pick = get_pick(spec, [freq1, freq2], mode, weighting-method, eventname)
 
 Load cst coefficients from database
 ```
-from frospy.splitting.load import loadmodel
-SF = loadmodel(modes='0T4', format='SAS')
+from frospy.splitting.load import load
+SF = load(modes='0T4', format='SAS')
 SF.plot()
 SF.plot_map()
 ```
