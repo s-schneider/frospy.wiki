@@ -6,11 +6,6 @@ Welcome to the frospy wiki!
  * [Installation](#installation)
  * [Update](#update)
  * [Usage](#usage)
- * [Spectrum](#spectrum)
- * [Run](#run)
- * [Commands and kwargs](#commands-and-kwargs)
- * [Picking Frequency Windows](#picking-frequency-windows)
- * [Timewindow and tapershape test](#timewindow-and-tapershape-test)
 
 ## Toroidal Mode Splittingfunctions
 
