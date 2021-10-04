@@ -7,8 +7,8 @@ The splitting functions of [Schneider & Deuss, 2020](https://doi.org/10.1093/gji
 http://www.frospy.org
 
 ## Examples
- * [Modes](#modes)
- * [Segment and Pick](#segment-and-pick)
- * [Spectrum](#spectrum)
- * [SplittingFunc](#splittingfunc)
- * [Spectrum App](spectrum-app)
+ * [Modes](https://github.com/s-schneider/frospy/wiki/Modes)
+ * [Segment and Pick](https://github.com/s-schneider/frospy/wiki/Segment-and-Pick)
+ * [Spectrum](https://github.com/s-schneider/frospy/wiki/Spectrum)
+ * [SplittingFunc](https://github.com/s-schneider/frospy/wiki/SplittingFunc)
+ * [Spectrum App](https://github.com/s-schneider/frospy/wiki/Spectrum-App)
