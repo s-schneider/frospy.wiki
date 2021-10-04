@@ -11,7 +11,7 @@ Spectrum is an example tool that uses frospy's core classes to plot normal mode 
 To use the app in a python script use the following lines:
 ```
 from frospy.spectrum.app import spectrum
-data = 'PATH-TO-DATA-FILE'
+data = 'PATH-TO-FROSPY/'
 syn = 'PATH-TO-SYNTHETICS-FILE'
 spectrum(data, syn)
 ```
@@ -21,6 +21,28 @@ To run spectrum from the command line enter the following line
 ```
 (nmpy) $ ipython run_spectrum.py
 ```
+Which asks for the data file location, enter the test data file which is provided.
+
+```
+Enter:
+data file location ('PATH/FILE.ahx')
+ -->  /Users/simon/dev/frospy/frospy/data/test/test.ahx
+Reading files ...
+	 No synthetic files loaded
+	 No cmt file loaded
+	 No segment file read.
+
+
+---------------------------
+Input start time in hours  > 5
+Input end time in hours    > 30
+Input start frequency in mHz > 1
+Input end frequency in mHz   > 1.2
+Current station: TAM VHT
+```
+Giving you this output
+![pick](https://user-images.githubusercontent.com/11460098/135813603-a0adec5b-f0f7-418a-88bf-481b5e53e6a4.png)
+
 
 | Command | Description |
 | :- |:-|
