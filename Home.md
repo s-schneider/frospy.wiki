@@ -21,3 +21,6 @@ The splittingfunctions of our [toroidal mode overtone paper](https://doi.org/10.
 * Splittingfunc / Set
 * Setup
 
+## Example program
+
+* [Spectrum App](Spectrum App)
