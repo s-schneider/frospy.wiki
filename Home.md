@@ -15,12 +15,12 @@ The splittingfunctions of our [toroidal mode overtone paper](https://doi.org/10.
 
 ## [Core Classes](core-classes)
 
-* Modes / Mode
-* Spectrum
-* Pick / Segment
-* Splittingfunc / Set
-* Setup
+ * Modes / Mode
+ * Spectrum
+ * Pick / Segment
+ * Splittingfunc / Set
+ * Setup
 
 ## Example program
 
-* [Spectrum App](#Spectrum App)
+ * [Spectrum App](spectrum-app)
