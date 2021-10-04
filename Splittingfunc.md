@@ -4,7 +4,7 @@
 
 Load cst coefficients from database
 ```
-from frospy.splitting.load import loadmodel
+from frospy.splitting.load import load
 SF = loadmodel(modes='0T4', format='SAS')
 SF.plot()
 SF.plot_map()
