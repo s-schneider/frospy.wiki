@@ -1,3 +1,4 @@
+Free Oscillation Toolbox   FrosPy
 Welcome to the frospy wiki!
 
 ## Content
