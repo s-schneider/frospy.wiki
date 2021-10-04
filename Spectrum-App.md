@@ -7,7 +7,7 @@ Spectrum is an example tool that uses frospy's core classes to plot normal mode 
  * [Picking Frequency Windows](#picking-frequency-windows)
  * [Timewindow and tapershape test](#timewindow-and-tapershape-test)
 
-## Usage
+## Run
 To use the app in a python script use the following lines:
 ```
 from frospy.spectrum.app import spectrum
@@ -16,7 +16,7 @@ syn = 'PATH-TO-SYNTHETICS-FILE'
 spectrum(data, syn)
 ```
 
-## Run
+
 To run spectrum from the command line enter the following line
 ```
 (nmpy) $ ipython run_spectrum.py
