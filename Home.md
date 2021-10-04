@@ -1,10 +1,10 @@
 Free Oscillation Toolbox   FrosPy
 Welcome to the frospy wiki!
 
-## Toroidal Mode Splittingfunctions
+## Splittingfunction Coefficients
 
-The splittingfunctions of our [toroidal mode overtone paper](https://doi.org/10.1093/gji/ggaa567) can be found here:
-  [cst file](https://github.com/s-schneider/frospy/tree/main/frospy/data/SAS/cst-coef-T.dat)
+The splitting functions of [Schneider & Deuss, 2020](https://doi.org/10.1093/gji/ggaa567) and [Talavera-Soza & Deuss, 2020](https://doi.org/10.1093/gji/ggaa499) can be found here:
+http://www.frospy.org
 
 ## Examples
 
