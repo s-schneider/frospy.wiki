@@ -6,6 +6,6 @@ Welcome to the frospy wiki!
 The splittingfunctions of our [toroidal mode overtone paper](https://doi.org/10.1093/gji/ggaa567) can be found here:
   [cst file](https://github.com/s-schneider/frospy/tree/main/frospy/data/SAS/cst-coef-T.dat)
 
-## Example program
+## Examples
 
  * [Spectrum App](spectrum-app)
