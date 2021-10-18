@@ -117,6 +117,11 @@ plt.show()
 ```
 ![fc_Tbranch](https://user-images.githubusercontent.com/16918868/137741907-04612569-2dfe-40d2-b2ad-b721253da031.png)
 
+```
+branch(SF_in=SF, degree=0, plot_Q=True)
+```
+![Q_Tbranch](https://user-images.githubusercontent.com/16918868/137754254-5f86b33f-3f6c-4474-87fa-22184498790d.png)
+
 To plot the degree two use
 ```
 branch(SF_in=SF, degree=2, mode='t', n=0)
