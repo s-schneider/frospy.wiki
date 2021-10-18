@@ -4,7 +4,7 @@
 Auxiliary input data for splitting function measurements can be added using the `Segment` and `Pick` classes.
 Segments are list-like objects which contain multiple `Pick` objects, i.e. frequency and time windows with additional information such as the weight, modes within the frequency window and event or source name.
 
-The following example demonstrates how to create `Pick` object of a frequency window for a given [Spectrum](https://github.com/s-schneider/frospy/wiki/Spectrum) object
+The following example demonstrates how to create `Pick` object of a frequency window for a given [Spectrum](https://github.com/s-schneider/frospy/wiki/Spectrum) object. An example [file](https://github.com/s-schneider/frospy/blob/main/frospy/data/examples/031111B.ahx) is provided in the repository. In this example replace the 'PATH/TO/REPO' with the actual path to where you cloned/downloaded the repository.
 
 ```
 >>> from obspy import read
