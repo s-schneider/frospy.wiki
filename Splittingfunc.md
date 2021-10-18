@@ -101,3 +101,18 @@ branch(SF_in=SF, degree=2, mode='t', n=0)
 plt.show()
 ```
 ![deg2_Tbranch](https://user-images.githubusercontent.com/16918868/137742357-ae1e65e7-355d-46cf-a024-d3d7d5bf9a77.png)
+
+To write the `Set` of modes to an external file use (the default format is `pickle`)
+```
+SF.write(filename=modes.out, format="dat")
+
+0.47672686
+-0.835299015
+-0.15809828
+0.257924169
+-0.0339646786
+-0.558668137
+1.11150587
+```
+The first line of the file contains the c00 coefficient, and second line of the file the d00 coefficient. All `s>0`coefficients are written after the second line.
+which will write a `cst` file, and will order the modes in the same way as in the input file
