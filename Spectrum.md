@@ -1,6 +1,6 @@
 ![spectrum](https://user-images.githubusercontent.com/11460098/105144305-525d3d00-5afd-11eb-9061-a3f02f1bdc21.png)
 
-Straightforward example
+The Spectrum class handles time series data and performs the fast Fourier Transform to obtain the frequency spectrum. Then it is straightforward to plot the spectra, as this example demonstrates:
 ![spectrum-simple](https://user-images.githubusercontent.com/11460098/123763038-af86c700-d8c3-11eb-9882-1c7884ce1fe1.png)
 ```
 from obspy.core import read
