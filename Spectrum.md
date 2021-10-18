@@ -24,7 +24,7 @@ from frospy.core.modes import read as read_modes
 from obspy.core import read
 import matplotlib.pyplot as plt
 
-st = read('/tmp/eejit_simons/splitting/alldatafiles/031111B.ahx')
+st = read('/PATH/TO/REPO/frospy/data/examples/031111B.ahx')
 tr = st[0]
 hours_start = 5
 hours_end = 50
