@@ -68,9 +68,15 @@ To plot the associated splitting function map
 ```
 SF.plot_map()
 ```
-The minimum and maximum degree plotted can be indicated for both plots using `smin` and `smax`.
-![0T4_coeffs_deg2](https://user-images.githubusercontent.com/16918868/137713718-7a695c2f-0a2f-4b36-9c51-827d4a141cd4.png)
+![0T4_map](https://user-images.githubusercontent.com/16918868/137741113-47c5493c-31d9-4cc7-9c08-3f3935890b04.png)
 
+The minimum and maximum degree plotted can be indicated for both plots using `smin` and `smax`.
+```
+SF.plot(smin=2, smax=2)
+SF.plot_map(smax=2)
+```
+![0T4_coeffs_deg2](https://user-images.githubusercontent.com/16918868/137713718-7a695c2f-0a2f-4b36-9c51-827d4a141cd4.png)
+![0T4_map_deg2](https://user-images.githubusercontent.com/16918868/137741129-9c9d2f0b-11c7-4b7d-a567-901f0aca3a18.png)
 The zero degree contribution (`s=0`) is never plotted in `plot_map`
 
 To plot a branch of modes
