@@ -14,11 +14,11 @@ modes = allmodes.select(name='0S2')
 mode = modes[0]
 
 >>> print(mode.n, mode.type, mode.l)
->>> 0 S 2
+0 S 2
 >>> print(mode.freq, mode.Q)
->>> 0.30928 509.684
+0.30928 509.684
 >>> print(mode.qcycle)
->>> 503.54622923492565
+503.54622923492565
 ```
 Accessing the information in a dict style, using `mode['n']`, `mode['type']` etc. works too.
 
@@ -27,9 +27,9 @@ It is also possible to create new Mode objects and give your own values as an in
 from frospy.core.modes import Mode
 mode = Mode(n=0, type='S', l=2, freq=0.309, Q=509)
 >>> print(mode.n, mode.type, mode.l)
->>> 0 S 2
+0 S 2
 >>> print(mode.freq, mode.Q)
->>> 0.309 509
+0.309 509
 >>> print(mode.qcycle)
->>> 503.3261416756563
+503.3261416756563
 ```
