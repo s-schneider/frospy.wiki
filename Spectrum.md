@@ -16,7 +16,7 @@ S = Spectrum(tr, hours_start, hours_end)
 # Frequency window
 freq_start = 1.0
 freq_end = 1.2
-S.plot(freq_start, freq_end)
+S.plot(freq_start, freq_end, show=True)
 ```
 
 Example including mode lines
