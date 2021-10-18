@@ -43,6 +43,14 @@ AttribDict({'0T4': AttribDict({'0': array([-0.83529902])})})
 >>> print(SF.dst_errors)
 AttribDict({'0T4': AttribDict({'0': QuantityError({'uncertainty': array([ 0.8114475]), 'lower_uncertainty': array([-0.8114475]), 'upper_uncertainty': array([-0.76121503]), 'confidence_level': [95.0]})})})
 ```
+To access a particular mode and degree type (Both the mode and degree identifiers are strings)
+```
+>>> print(SF.cst["0T4"]['2'])
+array([-0.15809828,  0.25792417, -0.03396468, -0.55866814,  1.11150587])
+>>> print(SF.cst_errors["0T4"]['2'])
+QuantityError({'uncertainty': array([ 0.15941604,  0.38631237,  0.06663173,  0.50420862,  1.23942459]), 'lower_uncertainty': array([-0.15941604,  0.26777515, -0.06547331, -0.50420862,  1.12589622]), 'upper_uncertainty': array([-0.05572271,  0.38631237,  0.03063844, -0.16643572,  1.23942459]), 'confidence_level': [95.0, 95.0, 95.0, 95.0, 95.0]})
+
+```
 
 To obtain the center frequency and Q of the mode computer from the zero degree coefficients use
 ```
