@@ -4,7 +4,7 @@
 
 Splitting functions are depth weighted averages of how a particular mode sees the Earth. This can be found in the two classes `splittingfunc` and `Set`. `Set` are list-like objects which contain multiple `splittingfunc` objects. The `splittingfunc` object contains splitting function observations (`cst` and `dst`) and their associated errors (`cst_errors` and `dst_errors`), both of which are dict-like objects.
 
-In order to load the `cst` coefficients and `dst` coefficients for a particular mode from the database you have to select the mode and the name of the observation of interest (e.g. SAS: Schneider & Deuss, 2021)
+To import the `cst` coefficients and `dst` coefficients of mode <img src="https://render.githubusercontent.com/render/math?math=_0T_4">  from Schneider & Deuss, 2021 (SAS), you can use the following lines of code, which creates a `splittingfunc` object, containing only the mode <img src="https://render.githubusercontent.com/render/math?math=_0T_4">
 ```
 from frospy.splitting.load import load
 SF = load(modes='0T4', format='SAS')
@@ -44,17 +44,20 @@ AttribDict({'0T4': AttribDict({'0': array([-0.83529902])})})
 AttribDict({'0T4': AttribDict({'0': QuantityError({'uncertainty': array([ 0.8114475]), 'lower_uncertainty': array([-0.8114475]), 'upper_uncertainty': array([-0.76121503]), 'confidence_level': [95.0]})})})
 ```
 
-To plot the coefficients and their uncertainties of each per degree type
-
+To plot the splitting function coefficients together with their corresponding uncertainties per degree
 ```
 SF.plot()
 ```
-![0T4_coeffs](file:///Users/sujania/Desktop/0T4_coeffs.png)
-To plot the associated splitting function map type
+![0T4_coeffs](https://user-images.githubusercontent.com/16918868/137713489-38b079b7-a330-4d7f-8b85-0efbb0d9771c.png)
+
+To plot the associated splitting function map
 ```
 SF.plot_map()
 ```
-The minimum and maximum degree plotted can be indicated for both plots using `smin` and `smax`. The zero degree contribution (s=0) is never plotted in plot_map
+The minimum and maximum degree plotted can be indicated for both plots using `smin` and `smax`.
+![0T4_coeffs_deg2](https://user-images.githubusercontent.com/16918868/137713718-7a695c2f-0a2f-4b36-9c51-827d4a141cd4.png)
+
+The zero degree contribution (`s=0`) is never plotted in `plot_map`
 
 To plot a branch of modes
 ```
