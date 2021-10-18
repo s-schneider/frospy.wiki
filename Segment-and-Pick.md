@@ -39,7 +39,7 @@ misfit: None
 
 
 ![segment](https://user-images.githubusercontent.com/11460098/105144300-51c4a680-5afd-11eb-9f85-996bf07fabd5.png)
-Multiple `Pick` objects
+Multiple `Pick` objects can be grouped in a `Segment` object, which is demonstrated in the following example:
 ```
 >>> from frospy import Segment
 >>> Seg = Segment()
