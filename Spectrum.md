@@ -19,7 +19,7 @@ freq_end = 1.2
 S.plot(freq_start, freq_end, show=True)
 ```
 
-Example including mode lines
+In the following example we include mode lines located at the center frequency of the modes within the frequency window. The center frequencies are read from the mode catalogue.
 ![spectrum-withmodes](https://user-images.githubusercontent.com/11460098/123763025-adbd0380-d8c3-11eb-9779-fee5feda67eb.png)
 ```
 from frospy.core import Spectrum
