@@ -9,10 +9,10 @@ Spectrum is an example tool that uses frospy's core classes to plot normal mode 
 ## Run
 To use the app in a python script use the following lines:
 ```
-from frospy.spectrum.app import spectrum
-data = 'PATH-TO-FROSPY/'
-syn = 'PATH-TO-SYNTHETICS-FILE'
-spectrum(data, syn)
+>>> from frospy.spectrum.app import spectrum
+>>> data = 'PATH-TO-FROSPY/'
+>>> syn = 'PATH-TO-SYNTHETICS-FILE'
+>>> spectrum(data, syn)
 ```
 
 
