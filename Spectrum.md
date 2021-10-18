@@ -6,6 +6,7 @@ Straight forward example
 from obspy.core import read
 from frospy.core import Spectrum
 
+# Replace /PATH/TO/REPO with your own frospy repository location
 st = read('/PATH/TO/REPO/frospy/data/examples/031111B.ahx')
 tr = st[0]
 hours_start = 5
@@ -24,6 +25,7 @@ from frospy.core.modes import read as read_modes
 from obspy.core import read
 import matplotlib.pyplot as plt
 
+# Replace /PATH/TO/REPO with your own frospy repository location
 st = read('/PATH/TO/REPO/frospy/data/examples/031111B.ahx')
 tr = st[0]
 hours_start = 5
