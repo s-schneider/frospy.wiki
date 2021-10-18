@@ -15,11 +15,10 @@ http://www.frospy.org
 - MW: [Masters & Widmer (1995)](https://mahi.ucsd.edu/Guy/sio224/mode_lect1.pdf)
 - PK: [Koelemeijer et al. (2013)]( https://doi.org/10.1002/grl.50514)
 - REM: [Reference Earth Model](https://igppweb.ucsd.edu/~gabi/rem.html)
-- RR: [Resovsky & Ritzwoller 1999]()
-- SAS: [Schneider & Deuss 2021]()
-- STS: [Talavera & Deuss]()
-- TCB: [???]()
-- TZ: [Tromp & Zanzerkia]()
+- RR: [Resovsky & Ritzwoller (1998)](https://doi.org/10.1029/97JB02482)
+- SAS: [Schneider & Deuss (2021)](https://doi.org/10.1093/gji/ggaa567)
+- STS: [Talavera & Deuss (2021)](https://doi.org/10.1093/gji/ggaa499)
+- TZ: [Tromp & Zanzerkia (1995)](https://doi.org/10.1029/95GL01810)
 - WZM: [Widmer, R., Zürn, W., & Masters, G. (1992)](https://doi.org/10.1111/j.1365-246X.1992.tb00572.x)
 
 ## Examples
