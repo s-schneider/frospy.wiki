@@ -91,4 +91,13 @@ SF = load(format='SAS', modes=['0T4', '0T5', '0T6', '0T7', '0T8'], return_set=Tr
 This modes can be plotted as a branch. To plot the center frequency and Q branch use
 ```
 branch(SF_in=SF, degree=0, plot_f_center=True, mode='t', n=0)
+plt.show()
 ```
+![fc_Tbranch](https://user-images.githubusercontent.com/16918868/137741907-04612569-2dfe-40d2-b2ad-b721253da031.png)
+
+To plot the degree two use
+```
+branch(SF_in=SF, degree=2, mode='t', n=0)
+plt.show()
+```
+![deg2_Tbranch](https://user-images.githubusercontent.com/16918868/137742357-ae1e65e7-355d-46cf-a024-d3d7d5bf9a77.png)
