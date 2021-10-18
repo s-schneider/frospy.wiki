@@ -43,4 +43,4 @@ S.plot(freq_start, freq_end, ax=ax, part='Amplitude')
 # Adding normal mode frequenies to the plot
 plot_modes(S, freq_start, freq_end, modes, ax)
 plt.show()
-``
+```
