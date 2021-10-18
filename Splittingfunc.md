@@ -49,7 +49,7 @@ To plot the coefficients and their uncertainties of each per degree type
 ```
 SF.plot()
 ```
-
+![0T4_coeffs](file:///Users/sujania/Desktop/0T4_coeffs.png)
 To plot the associated splitting function map type
 ```
 SF.plot_map()
