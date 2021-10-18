@@ -44,6 +44,20 @@ AttribDict({'0T4': AttribDict({'0': array([-0.83529902])})})
 AttribDict({'0T4': AttribDict({'0': QuantityError({'uncertainty': array([ 0.8114475]), 'lower_uncertainty': array([-0.8114475]), 'upper_uncertainty': array([-0.76121503]), 'confidence_level': [95.0]})})})
 ```
 
+To obtain the center frequency and Q of the mode computer from the zero degree coefficients use
+```
+>>> print(SF.get_fQ(mode_name="0T4"))
+((array([ 765.79448216]),
+  array([ 0.20113091]),
+  array([ 0.20113091]),
+  array([ 0.13410592])),
+ (array([ 265.54500343]),
+  array([ 32.50598719]),
+  array([ 22.59540067]),
+  array([ 32.50598719])))
+```
+which outputs (center freq, center freq err, center freq upper error, center freq lower error) and (Q,  Q error, Q upper error, Q lower error)
+
 To plot the splitting function coefficients together with their corresponding uncertainties per degree
 ```
 SF.plot()
