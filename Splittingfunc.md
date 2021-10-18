@@ -6,7 +6,7 @@ Splitting functions are depth weighted averages of how a particular mode sees th
 
 To import the `cst` coefficients and `dst` coefficients of mode <img src="https://render.githubusercontent.com/render/math?math=_0T_4">  from Schneider & Deuss, 2021 (SAS), you can use the following lines of code, which creates a `splittingfunc` object, containing only the mode <img src="https://render.githubusercontent.com/render/math?math=_0T_4">
 ```
-from frospy.splitting.load import load
+from frospy import load
 SF = load(modes='0T4', format='SAS')
 
 >>> print(SF.cst)
@@ -61,7 +61,7 @@ The zero degree contribution (`s=0`) is never plotted in `plot_map`
 
 To plot a branch of modes
 ```
-from frospy.splitting.load import load
+from frospy import load
 from frospy.plot.branch import branch
 
 SF = load(format='SAS', modes=['0T4', '0T5', '0T6', '0T7', '0T8'], return_set=True)
