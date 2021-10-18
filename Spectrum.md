@@ -14,9 +14,9 @@ hours_start = 5
 hours_end = 50
 S = Spectrum(tr, hours_start, hours_end)
 # Frequency window
-fw1 = 1.0
-fw2 = 1.2
-S.plot(fw1, fw2)
+freq_start = 1.0
+freq_end = 1.2
+S.plot(freq_start, freq_end)
 ```
 
 Example including mode lines
@@ -34,7 +34,7 @@ st = read('/PATH/TO/REPO/frospy/data/examples/031111B.ahx')
 tr = st[0]
 hours_start = 5
 hours_end = 50
-freq_start = 1
+freq_start = 1.0
 freq_end = 1.2
 S = Spectrum(tr, hours_start, hours_end)
 
