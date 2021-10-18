@@ -3,7 +3,7 @@ Welcome to the frospy wiki!
 
 ## Splitting function Coefficients
 
-The splitting functions of [Schneider & Deuss, 2020](https://doi.org/10.1093/gji/ggaa567) and [Talavera-Soza & Deuss, 2020](https://doi.org/10.1093/gji/ggaa499) can be found here:
+The splitting functions of [Schneider & Deuss, 2021](https://doi.org/10.1093/gji/ggaa567) and [Talavera-Soza & Deuss, 2021](https://doi.org/10.1093/gji/ggaa499) can be found here:
 http://www.frospy.org
 
 ### List of acronyms
