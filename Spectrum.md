@@ -9,10 +9,14 @@ from frospy.core import Spectrum
 # Replace /PATH/TO/REPO with your own frospy repository location
 st = read('/PATH/TO/REPO/frospy/data/examples/031111B.ahx')
 tr = st[0]
+# Time window
 hours_start = 5
 hours_end = 50
 S = Spectrum(tr, hours_start, hours_end)
-S.plot(1, 1.2)
+# Frequency window
+fw1 = 1.0
+fw2 = 1.2
+S.plot(fw1, fw2)
 ```
 
 Example including mode lines
