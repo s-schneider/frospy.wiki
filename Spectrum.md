@@ -6,7 +6,7 @@ Straight forward example
 from obspy.core import read
 from frospy.core import Spectrum
 
-st = read('my_file')
+st = read('/PATH/TO/REPO/frospy/data/examples/031111B.ahx')
 tr = st[0]
 hours_start = 5
 hours_end = 50
