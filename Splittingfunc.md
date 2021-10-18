@@ -79,13 +79,16 @@ SF.plot_map(smax=2)
 ![0T4_map_deg2](https://user-images.githubusercontent.com/16918868/137741129-9c9d2f0b-11c7-4b7d-a567-901f0aca3a18.png)
 The zero degree contribution (`s=0`) is never plotted in `plot_map`
 
-To plot a branch of modes
+
+To import a `Set` of modes use
 ```
 from frospy import load
 from frospy.plot.branch import branch
 
 SF = load(format='SAS', modes=['0T4', '0T5', '0T6', '0T7', '0T8'], return_set=True)
-
-branch(SF_in=SF, degree=0, plot_f_center=True, mode='t', n=0)
 ```
 
+This modes can be plotted as a branch. To plot the center frequency and Q branch use
+```
+branch(SF_in=SF, degree=0, plot_f_center=True, mode='t', n=0)
+```
