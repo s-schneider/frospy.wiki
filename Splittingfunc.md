@@ -79,6 +79,20 @@ SF.plot_map(smax=2)
 ![0T4_map_deg2](https://user-images.githubusercontent.com/16918868/137741129-9c9d2f0b-11c7-4b7d-a567-901f0aca3a18.png)
 The zero degree contribution (`s=0`) is never plotted in `plot_map`
 
+To write the coefficients of a mode to an external file use (the default format is `pickle`)
+```
+SF.write(filename=modes.out, format="dat")
+
+0.47672686
+-0.835299015
+-0.15809828
+0.257924169
+-0.0339646786
+-0.558668137
+1.11150587
+...
+```
+The first line of the file contains the c00 coefficient, and second line of the file the d00 coefficient. All `s>0`coefficients are written after the second line.
 
 To import a `Set` of modes use
 ```
@@ -102,17 +116,15 @@ plt.show()
 ```
 ![deg2_Tbranch](https://user-images.githubusercontent.com/16918868/137742357-ae1e65e7-355d-46cf-a024-d3d7d5bf9a77.png)
 
-To write the `Set` of modes to an external file use (the default format is `pickle`)
+To add additional splitting functions to the `Set` use
 ```
-SF.write(filename=modes.out, format="dat")
+SF += load(modes='0T9', format='SAS')
+SF.append(load(modes='0T10', format='SAS'))
+```
 
-0.47672686
--0.835299015
--0.15809828
-0.257924169
--0.0339646786
--0.558668137
-1.11150587
+To write the `Set` of modes to an external file called cst-coef.dat
 ```
-The first line of the file contains the c00 coefficient, and second line of the file the d00 coefficient. All `s>0`coefficients are written after the second line.
-which will write a `cst` file, and will order the modes in the same way as in the input file
+from frospy.core.splittingfunc.write import write
+write(SF)
+```
+which will write a `cst` file, and will order the modes in the same way as in the input file. An explanation of the format of the file is given in the file itself.
