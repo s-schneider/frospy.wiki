@@ -2,9 +2,9 @@
 
 ![set](https://user-images.githubusercontent.com/11460098/105144304-525d3d00-5afd-11eb-98eb-e9d146b9b262.png)
 
-Splitting functions are depth weighted averages of how a particular mode sees the Earth. In `frospy`, we provide a database of splitting function observations (`cst` and `dst`) and their associated errors (`cst_errors` and `dst_errors`). Both of them are dict-like objects. In
+Splitting functions are depth weighted averages of how a particular mode sees the Earth. This can be found in the two classes `splittingfunc` and `Set`. `Set` are list-like objects which contain multiple `splittingfunc` objects. The `splittingfunc` object contains splitting function observations (`cst` and `dst`) and their associated errors (`cst_errors` and `dst_errors`), both of which are dict-like objects.
 
-In order to load the `cst` coefficients and `dst` coefficients for a particular mode from the database you have to select the mode and the name of the observation (SAS: )
+In order to load the `cst` coefficients and `dst` coefficients for a particular mode from the database you have to select the mode and the name of the observation of interest (e.g. SAS: Schneider & Deuss, 2021)
 ```
 from frospy.splitting.load import load
 SF = load(modes='0T4', format='SAS')
@@ -43,6 +43,7 @@ AttribDict({'0T4': AttribDict({'0': array([-0.83529902])})})
 >>> print(SF.dst_errors)
 AttribDict({'0T4': AttribDict({'0': QuantityError({'uncertainty': array([ 0.8114475]), 'lower_uncertainty': array([-0.8114475]), 'upper_uncertainty': array([-0.76121503]), 'confidence_level': [95.0]})})})
 ```
+
 To plot the coefficients and their uncertainties of each per degree type
 
 ```
@@ -53,7 +54,7 @@ To plot the associated splitting function map type
 ```
 SF.plot_map()
 ```
-The minimum and maximum degree plotted can be indicated for both plots using `smin` and `smax`. The zero degree contribution (s=0) is not plotted in plot_map
+The minimum and maximum degree plotted can be indicated for both plots using `smin` and `smax`. The zero degree contribution (s=0) is never plotted in plot_map
 
 To plot a branch of modes
 ```
