@@ -120,6 +120,15 @@ To add additional splitting functions to the `Set` use
 ```
 SF += load(modes='0T9', format='SAS')
 SF.append(load(modes='0T10', format='SAS'))
+>>> print(SF)
+7 SplittingFunc(s) in Set:
+SAS with cst/dst for:  0T4
+SAS with cst/dst for:  0T5
+SAS with cst/dst for:  0T6
+SAS with cst/dst for:  0T7
+SAS with cst/dst for:  0T8
+SAS with cst/dst for:  0T9
+SAS with cst/dst for:  0T10
 ```
 
 To write the `Set` of modes to an external file called cst-coef.dat
