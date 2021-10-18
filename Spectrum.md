@@ -13,6 +13,8 @@ tr = st[0]
 hours_start = 5
 hours_end = 50
 S = Spectrum(tr, hours_start, hours_end)
+print(S.stats)
+>>> ADO | VHZ | 5.0-50.0 hrs
 # Frequency window
 freq_start = 1.0
 freq_end = 1.2
