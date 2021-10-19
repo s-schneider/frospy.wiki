@@ -33,3 +33,5 @@ mode = Mode(n=0, type='S', l=2, freq=0.309, Q=509)
 >>> print(mode.qcycle)
 503.3261416756563
 ```
+
+[sourcecode](https://github.com/s-schneider/frospy/blob/main/frospy/examples/modes.py)
