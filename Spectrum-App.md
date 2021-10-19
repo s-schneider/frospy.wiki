@@ -16,7 +16,7 @@ To use the app in a python script use the following lines:
 ```
 
 
-To run spectrum from the command line enter the following line
+To run spectrum from the command line enter the following line, while in the folder of the repo
 ```
 (nmpy) $ ipython run_spectrum.py
 ```
