@@ -150,3 +150,5 @@ from frospy.core.splittingfunc.write import write
 write(SF)
 ```
 which will write a `cst` file, and will order the modes in the same way as in the input file. An explanation of the format of the file is given in the file itself.
+
+[sourcecode](https://github.com/s-schneider/frospy/blob/main/frospy/examples/splittingfunc.py)
