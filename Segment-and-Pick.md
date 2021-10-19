@@ -50,3 +50,4 @@ Multiple `Pick` objects can be grouped in a `Segment` object, which is demonstra
 1 Picks(s) in Segment:
 ADO	| fw1: 1.025 fw2: 1.050 | tw1: 5.000 tw2: 50.000 | weight: 9.10e-05
 ```
+[sourcecode](https://github.com/s-schneider/frospy/blob/main/frospy/examples/segmentpick.py)
