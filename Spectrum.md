@@ -50,3 +50,4 @@ In the following example we include mode lines located at the center frequency o
 >>> plot_modes(S, freq_start, freq_end, modes, ax)
 >>> plt.show()
 ```
+[sourcecode](https://github.com/s-schneider/frospy/blob/main/frospy/examples/spectrum.py)
