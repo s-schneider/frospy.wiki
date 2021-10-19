@@ -46,7 +46,7 @@ Multiple `Pick` objects can be grouped in a `Segment` object, which is demonstra
 >>> from frospy import Segment
 >>> Seg = Segment()
 >>> Seg += pick
->>> Print(Seg)
+>>> print(Seg)
 1 Picks(s) in Segment:
 ADO	| fw1: 1.025 fw2: 1.050 | tw1: 5.000 tw2: 50.000 | weight: 9.10e-05
 ```
